@@ -3,7 +3,7 @@
 ## Team Details
 
 ## Gameplay Overview
-The Battleship is a guessing game between 2 players. Each player has his own grid board to place his ships secretly. The ships can be placed horizontally or vertically only. The length of the ships is random. The location of the ships is hidden from the other player. The players take turn to “shoot” the hidden ships of the opponent. Whoever destroys all the opponent’s hidden ships wins.
+The Battleship is a guessing game between 2 players. Each player has his own grid board to place his ships secretly. The ships can be placed horizontally or vertically only. The length of the ships is random. The location of the ships is hidden from the other player. The players take turns to “shoot” the hidden ships of the opponent. Whoever destroys all the opponent’s hidden ships wins.
 ## Game Screens and Flow
 
 ## User Interface
