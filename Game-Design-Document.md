@@ -14,6 +14,10 @@ The BoatSweeperis a guessing game between the user and the computer. Each player
 ## Game Screens and Flow
 
 ## User Interface
+Options:
+Option 1: select your ship and put them on the playing broad. There are 5 different boats: one boat is 5 grid long, one is 4 gird long, two are 3 grid long, one is 2 grid long.
+Option 2: sound option. Player can make it louder or mute. 
+Option 3: Player can pause the game. 
 
 ## Gameplay
 
