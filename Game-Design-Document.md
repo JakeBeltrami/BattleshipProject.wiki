@@ -1,3 +1,4 @@
+This is the Game Design Document for BoatSweeper.  
 ## Team Details
 ### BoatSweeper
 Created by:  
