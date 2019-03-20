@@ -21,6 +21,7 @@ Option 3: Player can pause the game.
 
 ### Intro Screen
 ![Intro Screen](https://axesis.com.au/swin/Intro.png)
+![Credits Screen](https://axesis.com.au/swin/Credits.png)
 
 ### Highscore Screen
 ![Highscore Screen](https://i.imgur.com/PssVOQL.png)
