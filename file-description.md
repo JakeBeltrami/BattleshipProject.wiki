@@ -52,3 +52,11 @@ ltiple ships. Then will try to destroy all around tiles that have been hit.
 File name	description
 lib	LIB files are an alternative to DLL files, which contain dynamic link libraries. TheLIB files contain static libraries that can be used as import libraries for DLL files, with the imported library files being marked with the .lib file suffix.
 resource	Resource file includes project image and music etc.
+
+bin
+The output executables go here, both for the app and for any tests and spikes.
+src
+The application and only the application’s source files.
+readme
+General information about the project in Markdown format.
+
